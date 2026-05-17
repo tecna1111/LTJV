@@ -1,3 +1,5 @@
+package Basic.Variables;
+
 public class typecasting {
     public static void main(String[] arg) {
         int totalScore = 847, maxScore = 1000;

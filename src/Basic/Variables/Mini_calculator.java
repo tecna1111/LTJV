@@ -1,3 +1,5 @@
+package Basic.Variables;
+
 public class Mini_calculator {
     public static long safeAdd(int a, int b) {
         return (long)a + b;

@@ -1,4 +1,4 @@
-package TTDK;
+package Basic.TTDK;
 
 public class BSS_String {
     public static boolean isSameIgnoreCase(String a, String b){

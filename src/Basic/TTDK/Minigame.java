@@ -1,4 +1,4 @@
-package TTDK;
+package Basic.TTDK;
 
 import java.util.Scanner;
 

@@ -1,3 +1,5 @@
+package Basic.Variables;
+
 import java.util.Scanner;
 
 public class TempConverter {

@@ -1,5 +1,4 @@
-import java.sql.SQLOutput;
-import java.util.Scanner;
+package Basic.Variables;
 
 public class dlvabien {
     static void main(String[] args) {
