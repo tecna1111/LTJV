@@ -59,6 +59,6 @@ public class XLHL {
             };
 
         } sc.close();
-
+// if-else dễ đọc hơn trong bài này vì xét trực tiếp theo khoảng điểm. switch dễ mắc lỗi hơn nếu không thực hiện ép kiểu từ double sang int trước khi xử lý
     }
 }
